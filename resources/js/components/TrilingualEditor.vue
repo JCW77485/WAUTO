@@ -16,7 +16,7 @@
       <input v-model="flow.trigger_key" type="text" class="w-full border rounded p-2" placeholder="e.g. welcome">
     </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       <!-- English -->
       <div class="border rounded p-4 bg-gray-50">
         <h2 class="font-bold mb-4 border-b pb-2">🇬🇧 English</h2>
